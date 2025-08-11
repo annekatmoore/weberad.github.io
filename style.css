@@ -1,0 +1,40 @@
+:root{
+  --bg:#ffffff;
+  --fg:#0e0e0e;
+  --muted:#5a5a5a;
+  --line:#e6e6e6;
+  --brand:#0e0e0e;
+  /* Replace this with your own file in /assets if you prefer */
+  --hero:url('https://images.unsplash.com/photo-1506377295352-e3154d43ea9e?q=80&w=2000&auto=format&fit=crop&ixlib=rb-4.0.3');
+  --overlay:rgba(0,0,0,0.35);
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);line-height:1.65;
+  font-family: Georgia, 'Times New Roman', Times, serif;}
+a{color:var(--brand);text-decoration:none;border-bottom:1px solid var(--brand);}
+.wrap{max-width:980px;margin:0 auto;padding:56px 20px 80px;}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px;}
+.brand{font-weight:700;letter-spacing:.25px;font-size:28px;line-height:1.2;white-space:nowrap}
+.brand .rule{display:inline-block;vertical-align:middle;height:1px;width:58px;background:var(--brand);
+  margin:0 10px;transform:translateY(-3px);}
+nav a{font-size:14px;color:var(--muted);border-bottom:1px solid transparent;margin-left:14px}
+nav a:hover{border-color:var(--muted);}
+.hero{position:relative;min-height:44vh;display:flex;align-items:flex-end;
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:30px;
+  background-image: var(--hero);background-size: cover;background-position:center;isolation:isolate;}
+.hero::before{content:"";position:absolute;inset:0;background:var(--overlay);z-index:0;}
+.hero-inner{position:relative;z-index:1;padding:34px 20px;max-width:980px;margin:0 auto;color:#fff;}
+.hero h1{margin:0 0 8px 0;font-size:36px;font-weight:700;letter-spacing:.2px;}
+.hero p{margin:6px 0;color:#f2f2f2}
+section{padding:24px 0;border-bottom:1px solid var(--line);}
+h2{font-size:22px;margin:0 0 8px 0;font-weight:700;}
+h3{font-size:18px;margin:10px 0 6px 0;font-weight:700;}
+p{margin:8px 0;}
+ul{margin:8px 0 8px 22px;}
+.contact a{font-weight:700;}
+footer{padding-top:18px;color:var(--muted);font-size:13px;}
+@media (max-width:640px){
+  .brand{font-size:22px;}
+  .hero h1{font-size:28px;}
+}
